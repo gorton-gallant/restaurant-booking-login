@@ -1,0 +1,120 @@
+#root {
+  max-width: 1280px;
+  min-width: 400px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.recomm-header-container {
+    background: #ffffff;
+    color: #00175a;
+    padding: 16px;
+    border-radius: 8px;
+    margin: 0 auto;
+}
+
+.recomm-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.recomm-header.heading {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.header-btn {
+    background: transparent;
+    border: 1px solid #006fcf;
+    border-radius: 4px;
+    padding: 8px;
+    cursor: pointer;
+    color: #006fcf
+}
+
+.recomm-body-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.recomm-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.recomm-input-label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-align: left;
+    color: #00175a;
+}
+
+.recomm-input {
+    padding: 8px;
+    border: 1px solid #7e8c99;
+    border-radius: 4px;
+    background: #f7f8f9;
+    color: #333333;
+}
+
+.recomm-btn-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.recomm-request-btn {
+    background: #006fcf;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 16px;
+
+}
+
+.recomm-status {
+    margin: 12px 0;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 14px;
+    display: none;
+}
+
+.recomm-result {
+    border: 1px solid #333333;
+    border-radius: 6px;
+    min-height: 200px;
+    background: white;
+    padding: 16px;
+}
+
+.recomm-result-json {
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    color: #333333;
+    border: 1px solid #e5e7eb;
+}
+
+.recomm-result-content {
+    text-align: center;
+    color: black;
+}
+
+.recomm-result-lightning {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
